@@ -1,14 +1,19 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <meta charset="utf-8">
     <title>Projects | STRIKE1///</title>
     <link href="css/cyanobacteria.css" rel="stylesheet" type="text/css" media="all">
     <link href="css/enhanced-styles.css" rel="stylesheet" type="text/css" media="all">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23008080'/%3E%3Ctext x='16' y='23' font-size='20' font-family='monospace' font-weight='bold' text-anchor='middle' fill='white'%3E//%3C/text%3E%3C/svg%3E">
+    <script>try{var t=localStorage.getItem('strike1-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
     <script src="js/site.js" defer></script>
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta charset="utf-8">
     <meta name="description" content="Featured repositories and build notes from lazarusfree: AES Implementation, SSRF Lab, ATM Simulation, and the STRIKE1/// Neocities site.">
     <meta name="theme-color" content="#2f6f6a">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Projects | STRIKE1///">
+    <meta property="og:description" content="Repositories by lazarusfree: AES Implementation, SSRF Lab, ATM Simulation.">
 </head>
 <body>
 <a class="skip-link" href="#content">Skip to content</a>
@@ -20,21 +25,20 @@
     </header>
 
     <aside class="small">
-        <nav>
-            <div>NAVIGATION <span class="status"></span></div>
+        <nav aria-label="Main">
+            <div>NAVIGATION <span class="status" aria-hidden="true"></span></div>
             <a href="index.html">Home</a>
             <a href="projects.html" class="active">Projects</a>
-            <a href="#project-notes">Notes</a>
             <a href="https://github.com/lazarusfree" target="_blank" rel="noopener">GitHub</a>
             <a href="https://github.com/lazarusfree?tab=repositories" target="_blank" rel="noopener">Repos</a>
         </nav>
 
         <div class="highlight system-panel">
             <strong>Quick links</strong>
-            <p><span class="status"></span> Four featured builds</p>
+            <p><span class="status" aria-hidden="true"></span> Three repos and this site</p>
             <p><strong>Handle:</strong> lazarusfree</p>
             <p><strong>Stacks:</strong> Python, Java, web, security</p>
-            <button class="button toggle-button" type="button" data-theme-toggle aria-pressed="false">Switch theme</button>
+            <button class="button toggle-button" type="button" data-theme-toggle aria-pressed="false">Dark mode</button>
         </div>
     </aside>
 
@@ -44,7 +48,7 @@
             <h1>Projects that double as learning notes.</h1>
 
             <div class="highlight">
-                <p>Everything here is public-facing on purpose. The goal is not just to ship code, but to leave behind readable notes, practical fixes, and enough context that the next version gets better.</p>
+                <p>Everything here is public. I write notes next to the code so the next version is better.</p>
             </div>
 
             <div class="button-row">
@@ -73,7 +77,6 @@
                     </div>
                     <div class="project-links">
                         <a href="https://github.com/lazarusfree/AES_implementation" class="button" target="_blank" rel="noopener">GitHub</a>
-                        <a href="#aes-implementation" class="button">Notes</a>
                     </div>
                 </article>
 
@@ -92,7 +95,6 @@
                     </div>
                     <div class="project-links">
                         <a href="https://github.com/lazarusfree/ssrf-lab" class="button" target="_blank" rel="noopener">GitHub</a>
-                        <a href="#ssrf-lab" class="button">Notes</a>
                     </div>
                 </article>
 
@@ -111,7 +113,6 @@
                     </div>
                     <div class="project-links">
                         <a href="https://github.com/lazarusfree/ATM-simulation" class="button" target="_blank" rel="noopener">GitHub</a>
-                        <a href="#atm-simulation" class="button">Notes</a>
                     </div>
                 </article>
 
@@ -130,40 +131,11 @@
                     </div>
                     <div class="project-links">
                         <a href="index.html" class="button">Home</a>
-                        <a href="#strike1-site" class="button">Notes</a>
                     </div>
                 </article>
             </div>
         </section>
 
-        <section class="full" id="project-notes">
-            <p class="section-label">Project notes</p>
-            <h2>Why each build exists</h2>
-
-            <article class="project-note" id="aes-implementation">
-                <h3>AES Implementation</h3>
-                <p>This project is about understanding the moving parts instead of treating cryptography as a black box. The repository combines an implementation with benchmarks and a written note explaining why ECB is educational but unsafe for actual sensitive data.</p>
-                <p class="meta-line">Repository: <a href="https://github.com/lazarusfree/AES_implementation" target="_blank" rel="noopener">github.com/lazarusfree/AES_implementation</a></p>
-            </article>
-
-            <article class="project-note" id="ssrf-lab">
-                <h3>SSRF Lab</h3>
-                <p>The SSRF lab exists to make the full loop visible: a vulnerable endpoint, a safe local reproduction path, and a secure version that combines allowlisting, resolved-IP checks, redirect blocking, port restrictions, and tests.</p>
-                <p class="meta-line">Repository: <a href="https://github.com/lazarusfree/ssrf-lab" target="_blank" rel="noopener">github.com/lazarusfree/ssrf-lab</a></p>
-            </article>
-
-            <article class="project-note" id="atm-simulation">
-                <h3>ATM Simulation</h3>
-                <p>This build is less about the theme of banking and more about application structure: Java 21, Spring Boot, Spring Security, Thymeleaf, JPA, and MySQL working together in one project that can grow into something more realistic over time.</p>
-                <p class="meta-line">Repository: <a href="https://github.com/lazarusfree/ATM-simulation" target="_blank" rel="noopener">github.com/lazarusfree/ATM-simulation</a></p>
-            </article>
-
-            <article class="project-note" id="strike1-site">
-                <h3>STRIKE1/// site</h3>
-                <p>The site is intentionally lightweight. It keeps the original retro layout style, but now points to real work, stores a theme choice locally, exposes a proper 404 page for Neocities, and stays easy to edit without tooling.</p>
-                <p class="meta-line">Navigation: <a href="index.html">Return home</a> or open the <a href="404.html">custom 404 page</a>.</p>
-            </article>
-        </section>
     </main>
 </div>
 

@@ -6,6 +6,9 @@
     --bg: #dce3e1;
     --gradientTop: white;
     --gradientBottom: rgb(240, 248, 255, .8);
+    --link: #0000ee;
+    --headerStart: white;
+    --headerEnd: rgb(240, 248, 255, .8);
     --transition-speed: 0.3s;
     --border-radius: 5px;
     --shadow: 0 2px 5px rgba(0,0,0,0.1);
@@ -28,9 +31,12 @@
     --bg: rgba(0,60,60,0.8);
     --gradientBottom: rgb(0, 50, 60);
     --gradientTop: darkslategrey;
+    --link: #7dbfff;
+    --headerStart: #001a1a;
+    --headerEnd: #003333;
 }
 header {
-    background: linear-gradient(135deg, var(--gradientTop) 0%, var(--accent) 50%, var(--gradientBottom) 100%);
+    background: linear-gradient(135deg, var(--headerStart) 0%, var(--accent) 50%, var(--headerEnd) 100%);
     position: relative;
     overflow: hidden;
 }
@@ -60,12 +66,9 @@ header::before {
         --bg: rgba(0,60,60,0.8);
         --gradientBottom: rgb(0, 50, 60);
         --gradientTop: darkslategrey;
-    }
-
-    a:link { color: #7dbfff; }
-
-    header {
-        background: linear-gradient(135deg, #001a1a 0%, var(--accent) 50%, #003333 100%);
+        --link: #7dbfff;
+        --headerStart: #001a1a;
+        --headerEnd: #003333;
     }
 
     header::before {
@@ -247,6 +250,9 @@ pre { overflow-x: auto; }
 a:hover, a:focus {
     font-style: italic;
 }
+a:link {
+    color: var(--link);
+}
 a:visited {
     color: var(--accent);
 }
@@ -294,6 +300,9 @@ a:visited {
 
 /* Reduced motion */
 @media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
     * {
         animation-duration: 0.01ms !important;
         animation-iteration-count: 1 !important;

@@ -1,14 +1,19 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <meta charset="utf-8">
     <title>STRIKE1/// | lazarusfree on the open web</title>
     <link href="css/cyanobacteria.css" rel="stylesheet" type="text/css" media="all">
     <link href="css/enhanced-styles.css" rel="stylesheet" type="text/css" media="all">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23008080'/%3E%3Ctext x='16' y='23' font-size='20' font-family='monospace' font-weight='bold' text-anchor='middle' fill='white'%3E//%3C/text%3E%3C/svg%3E">
+    <script>try{var t=localStorage.getItem('strike1-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
     <script src="js/site.js" defer></script>
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta charset="utf-8">
     <meta name="description" content="STRIKE1/// is a small Neocities outpost for lazarusfree: cryptography notes, defensive security labs, Java builds, and open source experiments.">
     <meta name="theme-color" content="#2f6f6a">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="STRIKE1///">
+    <meta property="og:description" content="Cryptography notes, defensive security labs, Java builds, and open source experiments by lazarusfree.">
 </head>
 <body>
 <a class="skip-link" href="#content">Skip to content</a>
@@ -20,8 +25,8 @@
     </header>
 
     <aside class="small">
-        <nav>
-            <div>NAVIGATION <span class="status"></span></div>
+        <nav aria-label="Main">
+            <div>NAVIGATION <span class="status" aria-hidden="true"></span></div>
             <a href="index.html" class="active">Home</a>
             <a href="projects.html">Projects</a>
             <a href="#outposts">Outposts</a>
@@ -31,20 +36,20 @@
 
         <div class="highlight system-panel">
             <strong>System status</strong>
-            <p><span class="status"></span> Signal stable</p>
+            <p><span class="status" aria-hidden="true"></span> Signal stable</p>
             <p><strong>Local browser time:</strong> <span id="local-time">--:--:--</span></p>
             <p><strong>Current note:</strong> <span id="system-note">Loading transmission...</span></p>
-            <button class="button toggle-button" type="button" data-theme-toggle aria-pressed="false">Switch theme</button>
+            <button class="button toggle-button" type="button" data-theme-toggle aria-pressed="false">Dark mode</button>
         </div>
     </aside>
 
     <main id="content" class="large">
         <section class="full hero-panel">
             <p class="section-label">Open web transmission</p>
-            <h1>Security notes, small systems, and web experiments from lazarusfree.</h1>
+            <h1>I'm lazarusfree. I build small security and backend projects and write up the fixes.</h1>
 
             <div class="highlight">
-                <p>This page is a lightweight Neocities front-end for the projects I am actively building and documenting: cryptography exercises, secure web labs, and backend-heavy experiments that teach by doing.</p>
+                <p>This is the front page for my repos: AES in Python, a local SSRF lab, and a Spring Boot ATM app. The write-ups live next to the code.</p>
             </div>
 
             <div class="inline-tags" aria-label="Core tools and interests">
@@ -64,13 +69,8 @@
 
         <section class="half">
             <p class="section-label">Current focus</p>
-            <h2>Learning by shipping and explaining the tradeoffs</h2>
-            <p>Recent work stays close to fundamentals: implementing AES modes in Python, building SSRF defenses that are easy to verify, and growing a Spring Boot application with authentication and persistence.</p>
-            <ul class="detail-list">
-                <li>AES-128, AES-192, and AES-256 internals</li>
-                <li>Defensive web security labs and regression testing</li>
-                <li>Java, Thymeleaf, MySQL, and backend workflow practice</li>
-            </ul>
+            <h2>What I'm working on</h2>
+            <p>AES modes in Python, SSRF defenses with regression tests, and a Spring Boot app with authentication and persistence.</p>
         </section>
 
         <section class="half">
@@ -94,21 +94,14 @@
 
         <section class="half">
             <p class="section-label">Site notes</p>
-            <h2>Built to stay simple on Neocities</h2>
-            <p>No framework and no build step. The site stays easy to update by editing plain HTML, CSS, and JavaScript whenever a new repo or note is ready to publish.</p>
-            <p>The design keeps the original retro shell intact, then adds just enough interaction to make it feel alive: theme memory, live time, clearer navigation, and better project detail.</p>
+            <h2>How the site works</h2>
+            <p>Plain HTML, CSS, and JavaScript with no framework or build step. To publish something new I edit a file and upload it.</p>
         </section>
 
         <section class="half">
             <p class="section-label">What I care about</p>
-            <h2>Open source with useful receipts</h2>
-            <p>I want the code to run, the explanation to be honest, and the write-up to be good enough that someone else can learn from the mistakes and the fixes.</p>
-            <ol class="detail-list">
-                <li>Understand the system before polishing the surface</li>
-                <li>Keep documentation close to the code</li>
-                <li>Use small projects to build strong fundamentals</li>
-                <li>Share work in public whenever possible</li>
-            </ol>
+            <h2>How I work</h2>
+            <p>I want the code to run and the explanation to be honest. Notes live next to the code so someone else can learn from the mistakes and the fixes.</p>
         </section>
 
         <section class="full" id="outposts">

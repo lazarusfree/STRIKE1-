@@ -40,12 +40,6 @@ nav a.active {
 /* Section improvements */
 section {
     padding: 15px;
-    transition: all var(--transition-speed) ease;
-}
-
-section:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
 }
 
 /* Header improvements */
@@ -112,8 +106,13 @@ li {
     transform: translateY(-2px);
 }
 
+.button:link,
 .button:visited {
     color: var(--text);
+}
+
+.button:active {
+    transform: translateY(2px) scale(0.98);
 }
 
 /* Status indicator */
@@ -210,7 +209,9 @@ li {
     border-color: var(--accent);
 }
 
+.repo-link:link,
 .repo-link:visited,
+.outpost-link:link,
 .outpost-link:visited {
     color: var(--text);
 }
@@ -296,12 +297,14 @@ footer {
     padding: 3px 8px;
     border-radius: 12px;
     border: 1px ridge var(--border);
+    color: #fff;
 }
 
-.status-active { background: linear-gradient(to right, #74C365, #5a9c4e); }
-.status-complete { background: linear-gradient(to right, #4a86e8, #2d5aa8); }
-.status-experimental { background: linear-gradient(to right, #e8b44a, #b58a2d); }
-.status-live { background: linear-gradient(to right, #7f6cff, #5043b8); }
+/* flat fills so the label contrast holds in both themes */
+.status-active { background: #2e7d32; }
+.status-complete { background: #2d5aa8; }
+.status-experimental { background: #e8b44a; color: #1a1a1a; }
+.status-live { background: #5043b8; }
 
 .project-description {
     flex-grow: 1;
